@@ -1,8 +1,6 @@
 ### Hi There ✊
 
-*No fancy resume showing how incompetent I am ;)*
-
-I'm slowly moving to [Codeberg](https://codeberg.org/mascal)
+I left for [Codeberg](https://codeberg.org/mascal)
 
 ### MIA statement 💀
 
